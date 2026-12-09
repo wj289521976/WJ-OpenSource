@@ -73,7 +73,7 @@
   </view>
 
   <view class="footer-note">
-    <text>清点助手 · 用数学替代打卡</text>
+    <text>还剩几粒 · 用数学替代打卡</text>
     <text style="margin-top:4px;font-size:11px;">消耗是时间的函数，不是用户操作的函数</text>
   </view>
 </view>

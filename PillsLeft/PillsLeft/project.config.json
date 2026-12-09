@@ -1,7 +1,7 @@
 {
   "appid": "wx733fa7ad0ac7081c",
-  "projectname": "清点助手",
-  "description": "清点助手——家庭用药管理微信小程序",
+  "projectname": "还剩几粒",
+  "description": "还剩几粒——家庭用药管理微信小程序",
   "miniprogramRoot": "src/",
   "compileType": "miniprogram",
   "libVersion": "3.3.4",

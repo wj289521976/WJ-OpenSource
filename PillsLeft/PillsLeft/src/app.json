@@ -11,7 +11,7 @@
     "pages/settings/settings"
   ],
   "window": {
-    "navigationBarTitleText": "清点助手",
+    "navigationBarTitleText": "还剩几粒",
     "navigationBarBackgroundColor": "#2F5496",
     "navigationBarTextStyle": "white",
     "backgroundColor": "#F5F5F5"

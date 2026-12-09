@@ -11,11 +11,11 @@ const {
 } = require('../../utils/storage');
 const { formatDate } = require('../../utils/date');
 
-// 备份文件名：清点助手备份-YYYYMMDD-HHmm.json（本地时区，分享留存可辨识）
+// 备份文件名：还剩几粒备份-YYYYMMDD-HHmm.json（本地时区，分享留存可辨识）
 function backupFileName() {
   const d = new Date();
   const p = (n) => (n < 10 ? '0' + n : '' + n);
-  return `清点助手备份-${formatDate(d).replace(/-/g, '')}-${p(d.getHours())}${p(d.getMinutes())}.json`;
+  return `还剩几粒备份-${formatDate(d).replace(/-/g, '')}-${p(d.getHours())}${p(d.getMinutes())}.json`;
 }
 
 // ISO 导出时间 → 本地 'YYYY-MM-DD HH:mm'（Modal 展示用；非法输入回退空串）

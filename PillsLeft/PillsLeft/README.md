@@ -14,9 +14,13 @@
 |---|---|---|
 | <img src="docs/images/01-today.png" width="280" alt="今日用药"> | <img src="docs/images/02-box.png" width="280" alt="药箱"> | <img src="docs/images/03-records.png" width="280" alt="记录"> |
 
-| 新增药品（三问式） | 药品详情 | |
+| 新增药品（三问式） | 药品详情 | 逐日明细 |
 |---|---|---|
-| <img src="docs/images/04-add.png" width="280" alt="新增药品"> | <img src="docs/images/05-detail.png" width="280" alt="药品详情"> | |
+| <img src="docs/images/04-add.png" width="280" alt="新增药品"> | <img src="docs/images/05-detail.png" width="280" alt="药品详情"> | <img src="docs/images/06-records-detail.png" width="280" alt="逐日明细"> |
+
+| 用药记录（每种药一行） | 自选导出时间段 | |
+|---|---|---|
+| <img src="docs/images/07-usage-records.png" width="280" alt="用药记录"> | <img src="docs/images/08-export-range.png" width="280" alt="自选导出时间段"> | |
 
 ## 为什么做这个
 
@@ -94,7 +98,6 @@ npm run check   # 仅工程健康检查
 
 - 本工具只做数量与时间的推算和记录，**不提供任何用药建议**，请遵医嘱用药。
 - 数据只存在本机，卸载小程序或清除微信缓存会丢失，请定期使用「设置 → 备份与恢复」。
-- 源码中部分界面文案仍是旧名「清点助手」，将随后续版本更新。
 
 ## 许可证
 

@@ -24,7 +24,7 @@ if (files.length === 0) {
   process.exit(1);
 }
 
-console.log(`清点助手 · 工程检查（${files.length} 组）\n`);
+console.log(`还剩几粒 · 工程检查（${files.length} 组）\n`);
 
 let failed = 0;
 for (const file of files) {

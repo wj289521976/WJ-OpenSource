@@ -28,7 +28,7 @@ App({
 
   globalData: {
     // 应用版本号（S5 起唯一事实来源：设置页展示、上传版本以此为准，与 package.json 同步）
-    appVersion: '2.0.0',
+    appVersion: '2.0.1',
     statusColors: {
       sufficient: '#52C41A',
       warning: '#FAAD14',
