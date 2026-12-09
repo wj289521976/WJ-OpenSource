@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+edge-tts
+python-dotenv
+pytest
+httpx
+tencentcloud-sdk-python
+requests
+pillow
+python-docx
+pymupdf

@@ -1,0 +1,27 @@
+# 密钥和配置
+.env
+*.pem
+*.key
+
+# 运行数据和日志
+runtime/
+logs/
+
+# 本地数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 依赖安装目录、缓存、构建产物
+node_modules/
+__pycache__/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# 生成的有声书成品
+输出/
+
+# 小说原文和整理版（有版权，只留在本机，不上传）
+资料库/

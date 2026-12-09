@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>音频说书</title>
+  <link rel="stylesheet" href="/static/style.css?v=20261204h">
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <h1>音频说书</h1>
+      <p class="sub">把 TXT 小说切成段，用现成人声读出来。</p>
+    </header>
+
+    <div class="panes">
+      <section class="pane">
+        <h2>书库</h2>
+        <div class="lib-head">
+          <span id="lib-path" class="lib-path"></span>
+          <button id="btn-pick" class="small">选择文件夹…</button>
+        </div>
+        <div id="book-list" class="book-list">加载中…</div>
+      </section>
+
+      <section class="pane">
+        <h2>这本书</h2>
+        <div id="detail-body" class="detail-empty">在左边点一本书，这里会显示章节数、预计时长和花费。</div>
+
+        <div id="controls" hidden>
+          <div class="row"><span class="label">人声</span><select id="voice"></select></div>
+          <div class="row"><span class="label">每段时长</span>
+            <select id="minutes">
+              <option value="5">5 分钟</option>
+              <option value="10" selected>10 分钟</option>
+              <option value="20">20 分钟</option>
+            </select>
+            或自填 <input id="minutes-custom" type="number" min="1" max="120" class="num"> 分钟
+          </div>
+          <div class="row"><span class="label">语速</span>
+            <select id="speed">
+              <option value="0.9">慢一点（0.9 倍）</option>
+              <option value="1" selected>正常</option>
+              <option value="1.1">快一点（1.1 倍）</option>
+            </select>
+          </div>
+          <div class="row"><span class="label">花费上限</span>
+            <input id="maxyuan" type="number" min="0" step="1" class="num" placeholder="不填 = 不限（元）">
+          </div>
+          <div class="btns">
+            <button id="btn-audition">试听这个音色</button>
+            <button id="btn-start" class="primary">开始生成</button>
+          </div>
+          <audio id="player" controls hidden></audio>
+          <p id="msg"></p>
+        </div>
+
+        <div id="other-gen"></div>
+        <div id="job" hidden>
+          <h2>生成进度</h2>
+          <div class="progress"><div id="bar"></div></div>
+          <div id="job-body"></div>
+          <div class="btns">
+            <button id="btn-stop" hidden>暂停</button>
+            <button id="btn-resume" hidden>继续生成</button>
+            <button id="btn-open" hidden>打开输出文件夹</button>
+            <button id="btn-discard" hidden class="danger">删除进度和成品</button>
+          </div>
+          <p class="note" id="transfer" hidden>传到手机：装 LocalSend 电脑手机互传最快；或用微信/QQ 发送；或数据线拷贝。手机用音乐/听书 App 打开这个文件夹即可顺序播放。</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="foot">小说原文和成品都只留在这台电脑上，不会上传。</footer>
+  </main>
+  <script src="/static/app.js?v=20261204h"></script>
+</body>
+</html>
