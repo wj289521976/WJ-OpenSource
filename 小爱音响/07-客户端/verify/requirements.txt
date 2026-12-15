@@ -1,0 +1,4 @@
+numpy
+edge-tts
+miniaudio
+sherpa-onnx

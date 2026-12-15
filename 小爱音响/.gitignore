@@ -1,0 +1,33 @@
+# 密钥与敏感配置（绝不入库）
+.env
+_private/
+*.pem
+*.key
+*.keystore
+
+# 本地工具链、固件、备份（体积大 / 个人环境）
+01-工具/
+02-APK/
+03-固件备份/
+05-固件包/
+
+# 客户端：模型、构建产物、录音与测试数据
+07-客户端/models/
+07-客户端/build/
+07-客户端/verify/data/
+07-客户端/verify/_raw/
+07-客户端/verify/_tmp/
+07-客户端/verify/_probe/
+07-客户端/verify/clips/
+07-客户端/verify/noise/
+
+# 通用忽略
+*.rar
+*.apk
+*.bin
+*.img
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
